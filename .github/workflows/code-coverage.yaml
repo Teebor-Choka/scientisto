@@ -26,7 +26,7 @@ jobs:
       # pattern hoprnet uses. OIDC is a workflow permission, not a repo secret, so it
       # works on Dependabot PRs too. Skipped for fork PRs, which can't mint an id-token.
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         if: >-
           github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         with:
